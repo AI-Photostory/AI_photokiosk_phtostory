@@ -1,1 +1,1 @@
-# AI_photokiosk_phtostory
+# photokiosk
